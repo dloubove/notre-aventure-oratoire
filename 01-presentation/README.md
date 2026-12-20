@@ -4,7 +4,7 @@
   <img src="../06-galerie/photos/06-souvenirs-et-victoire/photo-officielle-du-binome.jpeg" width="85%" alt="Photo officielle de Dan et Christ">
 </p>
 
-**LOUBOVE Dan Célestin** et **ITOUA NDEMBAULD Christ Emmanuel** ont formé un binôme à l'occasion de la **8ᵉ édition du Concours d'éloquence de l'Ucac-Icam**, organisée par le **Club Leadership** en décembre 2026.
+**LOUBOVE Dan Célestin** et **ITOUA NDEMBHAULD Christ Emmanuel** ont formé un binôme à l'occasion de la **8ᵉ édition du Concours d'éloquence de l'Ucac-Icam**, organisée par le **Club Leadership** en décembre 2026.
 
 Notre objectif était de défendre nos idées, de progresser dans l'art oratoire et de relever ensemble les défis proposés à chaque étape de la compétition.
 
@@ -17,8 +17,8 @@ Notre objectif était de défendre nos idées, de progresser dans l'art oratoire
       <br><strong>LOUBOVE Dan Célestin</strong>
     </td>
     <td align="center" width="50%">
-      <img src="../06-galerie/photos/06-souvenirs-et-victoire/photo-de-mon-binome-christ.jpeg" width="90%" alt="Christ ITOUA NDEMBAHULD">
-      <br><strong>ITOUA NDEMBAULD Christ Emmanuel</strong>
+      <img src="../06-galerie/photos/06-souvenirs-et-victoire/photo-de-mon-binome-christ.jpeg" width="90%" alt="Christ ITOUA NDEMBHAULD">
+      <br><strong>ITOUA NDEMBHAULD Christ Emmanuel</strong>
     </td>
   </tr>
 </table>
