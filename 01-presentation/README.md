@@ -18,7 +18,7 @@ Notre objectif était de défendre nos idées, de progresser dans l'art oratoire
     </td>
     <td align="center" width="50%">
       <img src="../06-galerie/photos/06-souvenirs-et-victoire/photo-de-mon-binome-christ.jpeg" width="90%" alt="Christ ITOUA NDEMBAHULD">
-      <br><strong>ITOUA NDEMBAHULD Christ Emmanuel</strong>
+      <br><strong>ITOUA NDEMBAULD Christ Emmanuel</strong>
     </td>
   </tr>
 </table>
