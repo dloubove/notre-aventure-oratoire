@@ -20,7 +20,7 @@
 </p>
 
 **LOUBOVE Dan Célestin (à droite)**  
-**ITOUA NDEMBAHULD Christ Emmanuel (à gauche)**
+**ITOUA NDEMBHAULD Christ Emmanuel (à gauche)**
 
 Deux étudiants, un binôme et une même ambition : défendre nos idées, repousser nos limites et faire de la parole un véritable instrument de réflexion et de conviction.
 
@@ -77,7 +77,7 @@ Il constitue à la fois une archive de notre participation et un souvenir d'une 
 </p>
 
 <p align="center">
-  LOUBOVE Dan Célestin & ITOUA NDEMBAHULD Christ Emmanuel<br>
+  LOUBOVE Dan Célestin & ITOUA NDEMBHAULD Christ Emmanuel<br>
   8ᵉ édition du Concours d'éloquence — Ucac-Icam<br>
   Décembre 2026
 </p>
