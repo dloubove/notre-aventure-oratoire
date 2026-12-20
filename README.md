@@ -19,8 +19,8 @@
   <img src="06-galerie/photos/06-souvenirs-et-victoire/photo-officielle-du-binome.jpeg" width="85%" alt="Photo officielle de Dan et Christ">
 </p>
 
-**LOUBOVE Dan Célestin**  
-**ITOUA NDEMBAHULD Christ Emmanuel**
+**LOUBOVE Dan Célestin (à droite)**  
+**ITOUA NDEMBAHULD Christ Emmanuel (à gauche)**
 
 Deux étudiants, un binôme et une même ambition : défendre nos idées, repousser nos limites et faire de la parole un véritable instrument de réflexion et de conviction.
 
