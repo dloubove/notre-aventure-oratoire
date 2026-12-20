@@ -109,8 +109,8 @@ Au-delà des prestations, cette aventure a été faite de rencontres, de soutien
       <br><sub>Dan LOUBOVE</sub>
     </td>
     <td align="center">
-      <img src="photos/06-souvenirs-et-victoire/photo-de-mon-binome-christ.jpeg" width="100%" alt="Christ ITOUA NDEMBAHULD">
-      <br><sub>Christ ITOUA NDEMBAHULD</sub>
+      <img src="photos/06-souvenirs-et-victoire/photo-de-mon-binome-christ.jpeg" width="100%" alt="Christ ITOUA NDEMBHAULD">
+      <br><sub>Christ ITOUA NDEMBHAULD</sub>
     </td>
   </tr>
 </table>
@@ -137,5 +137,5 @@ Nous en ressortons avec une victoire, des enseignements précieux et une expéri
 
 ---
 
-*LOUBOVE Dan Célestin & ITOUA NDEMBAHULD Christ Emmanuel*  
+*LOUBOVE Dan Célestin & ITOUA NDEMBHAULD Christ Emmanuel*  
 *8ᵉ édition du Concours d'éloquence — Ucac-Icam, décembre 2026*
