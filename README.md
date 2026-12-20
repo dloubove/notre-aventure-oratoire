@@ -15,7 +15,9 @@
 ---
 
 ## 👥 Le binôme
-
+<p align="center">
+  <img src="../06-galerie/photos/06-souvenirs-et-victoire/photo-officielle-du-binome.jpeg" width="85%" alt="Photo officielle de Dan et Christ">
+</p>
 **LOUBOVE Dan Célestin**  
 **ITOUA NDEMBAHULD Christ Emmanuel**
 
